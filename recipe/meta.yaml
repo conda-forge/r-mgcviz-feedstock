@@ -3,7 +3,7 @@
 
 package:
   name: r-mgcviz
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: df42e19a506bc991fc65e730081ac6d919484cecbec8755441cc5a9b3f7aee4b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
